@@ -48,12 +48,5 @@
 ---
 
 <p align="center">
-  <a href="https://jkagullo.is-pinoy.dev"><img src="https://badges.is-pinoy.dev/badge?type=certified&theme=dark" /></a>
   <a href="https://jkagullo.is-pinoy.dev"><img src="https://badges.is-pinoy.dev/badge/jkagullo?type=member&theme=dark" /></a>
-</p>
-
----
-
-<p align="center">
-  ![CommitPulse](https://commitpulse.vercel.app/api/streak?user=jkagullo)
 </p>
